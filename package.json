@@ -1,0 +1,24 @@
+{
+  "name": "proyecto_n_m_s",
+  "version": "1.0.0",
+  "description": "node_mongo_swagger",
+  "keywords": [
+    "nodejs",
+    "mongodb",
+    "mongoose",
+    "swagger",
+    "backend"
+  ],
+  "license": "MIT",
+  "author": "nicolas",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.16.2"
+  }
+}
